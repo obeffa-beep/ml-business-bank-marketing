@@ -64,3 +64,23 @@ Create a virtual environment and install the dependencies:
 - data/: Dataset
 - requirements.txt: Project dependencies
 - README.md: Project documentation
+
+### Model Explainability
+
+The selected Random Forest model is interpreted using:
+
+- Impurity-based feature importance
+- Permutation importance
+- Feature importance ranking comparison
+- Global SHAP analysis on 500 validation customers
+- Local SHAP explanations for the three highest-scoring customers
+- SHAP additivity verification
+
+Generated figures:
+
+- [Impurity-Based Feature Importance](figures/feature_importances.png)
+- [Permutation Importance](figures/permutation_importance.png)
+- [SHAP Beeswarm Plot](figures/shap_beeswarm.png)
+- [SHAP Waterfall – Customer 1](figures/shap_waterfall_top_1.png)
+- [SHAP Waterfall – Customer 2](figures/shap_waterfall_top_2.png)
+- [SHAP Waterfall – Customer 3](figures/shap_waterfall_top_3.png)
